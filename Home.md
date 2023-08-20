@@ -23,7 +23,7 @@ The [**Logitech C270**](https://www.logitech.com/en-us/products/webcams/c270-hd-
 
 The FTC SDK provides **built-in calibration values** for the FTC VisionPortal default resolution of 640x480, and no others.  Learn more at [**ftc-docs**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html).
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#Webcams-for-FTC-VisionPortal]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
 ## Logitech C920
 
@@ -35,7 +35,7 @@ The [**Logitech C920**](https://www.logitech.com/en-us/products/webcams/c920s-pr
 
 The FTC SDK provides **built-in calibration values** for the FTC VisionPortal default resolution of 640x480, and five others: 640x360, 800x448, 800x600, 864x480, and 1920x1080.  Learn more at [**ftc-docs**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html).
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#Webcams-for-FTC-VisionPortal]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
 ## Logitech C310
 
@@ -47,7 +47,7 @@ The [**Logitech C310**](https://www.logitech.com/en-us/products/webcams/c310-hd-
 
 The FTC SDK provides **built-in calibration values** for the FTC VisionPortal default resolution of 640x480, and for 640x360.  Learn more at [**ftc-docs**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html).
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#Webcams-for-FTC-VisionPortal]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
 ## Microsoft LifeCam HD-3000 v1/v2
 
@@ -59,7 +59,7 @@ The [**Microsoft LifeCam HD-3000**](https://www.microsoft.com/en/accessories/pro
 
 For v1 and v2 of this webcam, the FTC SDK provides **built-in calibration values** for the FTC VisionPortal default resolution of 640x480, and no others.  Learn more at [**ftc-docs**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html).
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#Webcams-for-FTC-VisionPortal]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
 ## Other Webcams
 
@@ -73,7 +73,7 @@ One difference is that many global shutter cameras use a compressed video format
 
 Here is one example of a global shutter webcam, tested to work with the FTC VisionPortal:
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#Webcams-for-FTC-VisionPortal]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
 ## Arducam Global Shutter 120 FPS
 
@@ -90,7 +90,7 @@ The FTC SDK provides **no** built-in calibration values for this webcam.  Learn 
 <i>Two other tested global shutter webcams (offering different resolutions than the Arducam) are from [**Kayeton**](https://www.aliexpress.us/item/3256804287066234.html) and 
 [**ELP**](https://www.aliexpress.us/item/2251832829079715.html), both available from AliExpress and other online retailers.</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#Webcams-for-FTC-VisionPortal]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
 ============
 
