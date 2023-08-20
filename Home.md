@@ -6,6 +6,8 @@ This text does not appear at the published wiki.
 
 <i>v01 8-19-2023 posted first draft, by request of D. Diaz (wants a list at ftc-docs for CENTERSTAGE kickoff)</i>
 
+v02 dated 8-20-23 incorporated comments by @Windwoes
+
 -->
 
 
@@ -67,15 +69,15 @@ For v1 and v2 of this webcam, the FTC SDK provides **built-in calibration values
 
 ## Other Webcams
 
-Many other webcams are available online, with and without published [**UVC compatibility**](https://en.wikipedia.org/wiki/List_of_USB_video_class_devices).  The FTC SDK generally supports **UVC webcams**, and also works with many other webcams lacking published UVC compatibility.
+Many other webcams are available online, with and without published [**UVC compatibility**](https://en.wikipedia.org/wiki/List_of_USB_video_class_devices).  The FTC SDK supports **only** UVC compatible webcams.  Many modern webcams are UVC compatible without specifically advertising it; often indicated by "no drivers needed".
 
-In general, other webcams will require user-provided [**calibration values**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html) for AprilTag [**pose estimation**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_pose/apriltag-pose.html).
+In general, other webcams (not listed above) will require user-provided [**calibration values**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html) for AprilTag [**pose estimation**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_pose/apriltag-pose.html).
 
-A webcam opens its shutter to allow light ("the image") to reach the detector's array of small sensors (pixels).  Most webcams read the image data, one pixel row at a time.  This is called a **"rolling shutter"**.
+A digital camera opens its shutter to allow light ("the image") to reach the detector's array of small sensors (pixels).  (Webcam shutters are typically electronic, not mechanical.)  Most webcams use a **"rolling shutter"**, where the the image data is read **one pixel row at a time**.
 
-Another type of webcam, called **"global shutter"**,  reads all pixels at the same instant.  This can help when the webcam (robot) is moving fast.  Teams are encouraged to research the characteristics of rolling shutter vs. global shutter.
+Another type of webcam, called **"global shutter"**,  reads all pixels at the same time.  This can help when the webcam (robot) is moving fast.  Teams are encouraged to research the characteristics of rolling shutter vs. global shutter.
 
-One difference is that many global shutter cameras use a compressed video format called **MJPEG**.  This saves bandwidth, to offset a higher frame rate (frames per second or FPS).  The FTC VisionPortal uses a default video format called **YUY2**, but does allow specifying MJPEG.
+One difference is that many global shutter cameras use a compressed video format called **MJPEG**.  This saves bandwidth, to offset a higher frame rate (frames per second or FPS).  The FTC VisionPortal uses a default (uncompressed) video format called **YUY2**, but does allow specifying MJPEG.
 
 Below is one example of a global shutter webcam, tested to work with the FTC VisionPortal.
 
@@ -87,7 +89,7 @@ Below is one example of a global shutter webcam, tested to work with the FTC Vis
 
 The [**Arducam Global Shutter 120 FPS**](https://www.arducam.com/product/arducam-120fps-global-shutter-usb-camera-board-1mp-720p-ov9281-uvc-webcam-module-with-low-distortion-m12-lens-without-microphones-for-computer-laptop-android-device-and-raspberry-pi/) is available at some online retailers, including [Amazon](https://www.amazon.com/Arducam-Distortion-Microphones-Computer-Raspberry/dp/B096M5DKY6).
 
-**Supported Resolutions** in YUY2 format: 1280x720, 1280x800.
+**Supported Resolutions** in YUY2 format: 1280x720, 1280x800.  Note frame rate limitations.
 
 **Supported Resolutions** in MJPEG format: 320x240, 640x480, 800x600, 1280x720, 1280x800.
 
