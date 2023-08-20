@@ -11,7 +11,11 @@ This text does not appear at the published wiki.
 
 ## Introduction
 
-This is a short list of common webcams that are known to work with the [**FTC VisionPortal**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/visionportal_overview/visionportal-overview.html) and the [**FTC Camera Controls**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/visionportal_camera_controls/visionportal-camera-controls.html).  VisionPortal is a comprehensive new interface for FTC vision processing, including AprilTag and TensorFlow Object Detection (TFOD).
+This is a short list of common webcams that are known to work with the [**FTC VisionPortal**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/visionportal_overview/visionportal-overview.html) and the [**FTC Camera Controls**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/visionportal_camera_controls/visionportal-camera-controls.html).
+
+VisionPortal is a comprehensive new interface for FTC vision processing, including AprilTag and TensorFlow Object Detection (TFOD).
+
+Many more webcams can work with the FTC VisionPortal; this is a short list of models with built-in calibrations suitable for AprilTag [**pose estimation**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_pose/apriltag-pose.html).
 
 ## Logitech C270
 
@@ -65,13 +69,15 @@ For v1 and v2 of this webcam, the FTC SDK provides **built-in calibration values
 
 Many other webcams are available online, with and without published [**UVC compatibility**](https://en.wikipedia.org/wiki/List_of_USB_video_class_devices).  The FTC SDK generally supports **UVC webcams**, and also works with many other webcams lacking published UVC compatibility.
 
+In general, other webcams will require user-provided [**calibration values**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_camera_calibration/apriltag-camera-calibration.html) for AprilTag [**pose estimation**](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_pose/apriltag-pose.html).
+
 A webcam opens its shutter to allow light ("the image") to reach the detector's array of small sensors (pixels).  Most webcams read the image data, one pixel row at a time.  This is called a **"rolling shutter"**.
 
 Another type of webcam, called **"global shutter"**,  reads all pixels at the same instant.  This can help when the webcam (robot) is moving fast.  Teams are encouraged to research the characteristics of rolling shutter vs. global shutter.
 
 One difference is that many global shutter cameras use a compressed video format called **MJPEG**.  This saves bandwidth, to offset a higher frame rate (frames per second or FPS).  The FTC VisionPortal uses a default video format called **YUY2**, but does allow specifying MJPEG.
 
-Here is one example of a global shutter webcam, tested to work with the FTC VisionPortal:
+Below is one example of a global shutter webcam, tested to work with the FTC VisionPortal.
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Webcams-for-FTC-VisionPortal/wiki#webcams-for-ftc-visionportal]]</i><p>
 
